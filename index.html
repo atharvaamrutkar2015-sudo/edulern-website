@@ -5,13 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>EduLearn</title>
 
-<!-- Google Analytics -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXX"></script>
+<!-- ✅ Google Analytics (UPDATED) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YX81MR478Q"></script>
 <script>
 window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
-gtag('config', 'G-XXXXXXX');
+gtag('config', 'G-YX81MR478Q');
 </script>
 
 <style>
@@ -234,22 +234,18 @@ footer {
 </footer>
 
 <script>
-// Navbar shadow on scroll
 window.addEventListener("scroll", function() {
     document.getElementById("navbar").classList.toggle("scrolled", window.scrollY > 50);
 });
 
-// Toggle mobile menu
 function toggleMenu() {
     document.getElementById("navLinks").classList.toggle("active");
 }
 
-// Scroll to courses
 function scrollToSection() {
     document.getElementById("courses").scrollIntoView({ behavior: "smooth" });
 }
 
-// Reveal cards on scroll
 const cards = document.querySelectorAll(".card");
 
 window.addEventListener("scroll", () => {
